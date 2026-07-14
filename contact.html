@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Lakes of Nepal | Contact Us</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body id="top">
+    <div class="header">
+      <div class="logo">The Lakes of Nepal</div>
+
+      <nav class="nav_bar">
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="lakes.html">Famous Lakes</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="travel.html">Visitor Info</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="slider" id="slider">
+      <button id="before">&#10094;</button>
+      <div class="slider_text">
+        <h2>Contact Us</h2>
+        <p>Questions, Feedback or Share Your Experience</p>
+      </div>
+      <button id="after">&#10095;</button>
+    </div>
+
+    <div class="matter_single">
+      <div class="contact_box">
+        <p>Fill in the given form for any inquiries, feedback or if you simply have a lake experience w sharing.</p>
+        <form action="#" onsubmit="return formValidate()">
+        <table class="contact_form">
+        <tr>
+          <td><label for="name">Name</label></td>
+          <td>
+            <input type="text" name="name" id="name" placeholder="Enter your full name"/> 
+            <br> 
+            <span id="name_error"></span></td>
+        </tr>
+        <tr>
+          <td><label for="address">Address</label></td>
+          <td>
+            <input type="text" name="address" id="address" placeholder="Enter your address" />
+            <br> 
+            <span id="address_error"></span></td>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td>
+            <input type="email" name="email" id="email" placeholder="yourmail@example.com" />
+            <br> 
+            <span id="email_error"></span></td>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="country">Country</label></td>
+          <td>
+            <select name="country" id="country">
+              <option value="">---Select Your Country---</option>
+              <option value="np">Nepal</option>
+              <option value="in">India</option>
+              <option value="us">United States</option>
+              <option value="ca">Canada</option>
+              <option value="uk">United Kingdom</option>
+              <object value="other">Other</object>
+            </select>
+            <br> 
+            <span id="country_error"></span></td>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="message">Message</label></td>
+          <td>
+            <textarea id="message" cols="50" rows="10" name="message" placeholder="Write your message here!"></textarea>
+            <br> 
+            <span id="message_error"></span></td>
+          </td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>
+            <input type="submit" />
+            <input type="reset" value="Clear" />
+          </td>
+        </tr>
+      </table>
+      </form>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="title">The Lakes Of Nepal</p>
+      <p>Address: Kathmandu, Nepal</p>
+      <p>Phone: +977 9800000000</p>
+      <p>Email: <a href="mailto:lakesofnp@gmail.com">lakesofnp@gmail.com</a></p>
+      <p class="copyright">@2026 | All Rights Reserved</p>
+    </div>
+
+    <a href="#top" id="top_of_page">Top of the Page</a>
+
+    <script>
+      window.onscroll = function () {
+        let button = document.getElementById("top_of_page");
+
+        if (document.documentElement.scrollTop > 700) {
+          button.style.display = "flex";
+        } else {
+          button.style.display = "none";
+        }
+      };
+
+      const image = [
+        "image/phoksundoslider.jpg",
+        "image/raraslider.jpg",
+        "image/phewaslider.jpg",
+        "image/tilichoslider.jpg",
+      ];
+      let current = 0;
+      const slider = document.getElementById("slider");
+
+      function imageSlider() {
+        slider.style.backgroundImage =
+          "linear-gradient(rgba(27,58,75,0.55), rgba(27,58,75,0.72)), url('" +
+          image[current] +
+          "')";
+      }
+
+      imageSlider();
+
+      document.getElementById("after").onclick = function () {
+        current++;
+        if (current >= image.length) {
+          current = 0;
+        }
+        imageSlider();
+      };
+
+      function formValidate() {
+        clearMessage();
+        var name = document.getElementById("name");
+        var address = document.getElementById("address");
+        var email = document.getElementById("email");
+        var country = document.getElementById("country");
+        var message = document.getElementById("message");
+        var return_flag = true;
+
+        if (name.value == "") {
+          document.getElementById("name_error").textContent = "Enter your name";
+          return_flag = false;
+        }
+
+        if (address.value == "") {
+          document.getElementById("address_error").textContent = "Enter your address";
+          return_flag = false;
+        }
+
+        if (email.value == "") {
+          document.getElementById("email_error").textContent = "Enter your email";
+          return_flag = false;
+        }
+
+        if (country.value == "") {
+          document.getElementById("country_error").textContent = "Enter your country";
+          return_flag = false;
+        }
+
+        if (message.value == "") {
+          document.getElementById("message_error").textContent = "Enter your message";
+          return_flag = false;
+        }
+
+        return return_flag;  
+      }
+
+      function clearMessage() {
+        document.getElementById("name_error").textContent="";
+        document.getElementById("address_error").textContent="";
+        document.getElementById("email_error").textContent="";
+        document.getElementById("country_error").textContent="";
+        document.getElementById("message_error").textContent="";
+      }
+    </script>
+  </body>
+</html>

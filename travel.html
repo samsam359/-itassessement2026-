@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Lakes of Nepal | Visitor Info</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body id="top">
+    <div class="header">
+      <div class="logo">The Lakes of Nepal</div>
+
+      <nav class="nav_bar">
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="lakes.html">Famous Lakes</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="travel.html">Visitor Info</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+
+    <div class="slider" id="slider">
+      <button id="before">&#10094;</button>
+      <div class="slider_text">
+        <h2>Visitor Information</h2>
+        <p>'Visiting Lakes of Nepal'</p>
+      </div>
+      <button id="after">&#10095;</button>
+    </div>
+    
+    <div class="matter_single">
+      <p>Every lake offers a different experience depending on its altitude and the time of year. Lower-altitude lakes such as Phewa Lake can be visited any
+        time of year, but the clearest mountain views are usually during autumn
+        (September to November) and spring (March to May). High-altitude lakes
+        like Gosaikunda and Tilicho are only accessible during specific trekking
+        seasons, so always check trail conditions before planning a trip there. <br> The table below presents the approximate elevation and recommended visiting seasons along with activities to do nearby for each lake featured on this website. These suggestions are meant to serve as helpful guidance and should not be considered a proper travel itinerary.</p>
+      <div class="table_wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Region</th>
+              <th>Lake</th>
+              <th>Altitude</th>
+              <th>Best Season to Visit</th>
+              <th>Activities Nearby</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td rowspan="2">Annapurna Region</td>
+              <td>Tilicho Lake</td>
+              <td>4,919 m</td>
+              <td>March-April, September-October</td>
+              <td>Trekking, Photography</td>
+            </tr>
+            <tr>
+              <td>Kapuche Lake</td>
+              <td>4,109 m</td>
+              <td>March-May, September-November</td>
+              <td>Camping, Trekking</td>
+            </tr>
+            <tr>
+              <td>Dolpo Region</td>
+              <td>Shey Phoksundo Lake</td>
+              <td>3,611 m</td>
+              <td>April-May , September-October</td>
+              <td>Trekking, Photography</td>
+            </tr>
+            <tr>
+              <td>Karnali Region</td>
+              <td>Rara Lake</td>
+              <td>2,990 m</td>
+              <td>April-June, September-October</td>
+              <td>Camping, Bird Watching</td>
+            </tr>
+            <tr>
+              <td>Khumbu Region</td>
+              <td>The Gokyo Lake System</td>
+              <td>4,790 m</td>
+              <td>March-May, September-November</td>
+              <td>Camping, Bird Watching</td>
+            </tr>
+            <tr>
+              <td rowspan="2">Langtang Region</td>
+              <td>Gosaikunda</td>
+              <td>4,380 m</td>
+              <td>March-May, September-November</td>
+              <td>Pilgrimage, Trekking</td>
+            </tr>
+            <tr>
+              <td>Bhairavkunda</td>
+              <td>3,900 m</td>
+              <td>March-May, September-November</td>
+              <td>Boating, paragliding, lakeside cafes</td>
+            </tr>
+            <tr>
+              <td>Manaslu Region</td>
+              <td>Birendra Lake</td>
+              <td>3,691 m</td>
+              <td>March-May , September-November</td>
+              <td>Trekking, Glacier viewing</td>
+            </tr>
+            <tr>
+              <td>Pokhara Region</td>
+              <td>Phewa Lake</td>
+              <td>742 m</td>
+              <td>March-May , September-November</td>
+              <td>Boating, Paragliding, Kayaking</td>
+            </tr>
+             <tr>
+              <td>Rolwaling Region</td>
+              <td>Tsho Rolpa Lake</td>
+              <td>4,580 m</td>
+              <td>March-May , October-November</td>
+              <td>Trekking, Glacier viewing</td>
+            </tr>
+            <tr>
+              <td>Sindhupalchok Region</td>
+              <td>Panch Pokhari</td>
+              <td>4,100 m</td>
+              <td>May-June , October-November</td>
+              <td>Pilgrimage, Trekking, Camping</td>
+            </tr>
+            <tr>
+              <td colspan="5">Note : Altitudes are approximate and the activities are available based on the season you visit.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="title">The Lakes Of Nepal</p>
+      <p>Address: Kathmandu, Nepal</p>
+      <p>Phone: +977 9800000000</p>
+      <p>Email: <a href="mailto:lakesofnp@gmail.com">lakesofnp@gmail.com</a></p>
+      <p class="copyright">@2026 | All Rights Reserved</p>
+    </div>
+
+    <a href="#top" id="top_of_page">Top of the Page</a>
+
+    <script>
+      window.onscroll = function () {
+        let button = document.getElementById("top_of_page");
+
+        if (document.documentElement.scrollTop > 700) {
+          button.style.display = "flex";
+        } else {
+          button.style.display = "none";
+        }
+      };
+
+      const image = [
+        "image/raraslider.jpg",
+        "image/phewaslider.jpg",
+        "image/tilichoslider.jpg",
+        "image/phoksundoslider.jpg",
+      ];
+
+      let current = 0;
+      const slider = document.getElementById("slider");
+
+      function imageSlider() {
+        slider.style.backgroundImage =
+          "linear-gradient(rgba(27,58,75,0.55), rgba(27,58,75,0.72)), url('" +
+          image[current] +
+          "')";
+      }
+
+      imageSlider();
+
+      document.getElementById("after").onclick = function () {
+        current++;
+        if (current >= image.length) {
+          current = 0;
+        }
+        imageSlider();
+      };
+    </script>
+  </script>
+
+  </body>
+</html>
