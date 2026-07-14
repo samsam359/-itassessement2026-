@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Lakes of Nepal | Photo Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="header">
+      <div class="logo">The Lakes of Nepal</div>
+
+      <nav class="nav_bar">
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="lakes.html">Famous Lakes</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="travel.html">Visitor Info</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="slider" id="slider">
+      <button id="before">&#10094;</button>
+      <div class="slider_text">
+        <h2>Capturing Lakes of Nepal</h2>
+        <p>'Still waters that stir the soul'</p>
+      </div>
+      <button id="after">&#10095;</button>
+    </div>
+
+    <div class="matter_single">
+      <div class="gallery_grid">
+        <a
+          href="image/gallery1.jpg"
+          target="_blank"
+          title="On a bench by Phoksundo Lake in Nepal amidst stunning mountain scenery."
+        >
+          <img src="image/gallery1.jpg" alt="Phoksundo Lake" />
+        </a>
+
+        <a
+          href="image/g2.jpg"
+          target="_blank"
+          title="Peaceful scene of blue rowboats on a calm lake at sunset with mountain backdrop"
+        >
+          <img src="image/g2.jpg" alt="Phewa Lake" />
+        </a>
+
+        <a
+          href="image/g3.jpg"
+          target="_blank"
+          title="At the Gokyo lakes with majestic snow-capped mountains"
+        >
+          <img src="image/g3.jpg" alt="Gokyo Lake" />
+        </a>
+
+        <a
+          href="image/g4.jpg"
+          target="_blank"
+          title="Breathtaking view of Machhapuchhare's reflection in Phewa Lake"
+        >
+          <img src="image/g4.jpg" alt="Phewa Lake" />
+        </a>
+
+        <a
+          href="image/g5.jpg"
+          target="_blank"
+          title="Serene view of still Rara Lake"
+        >
+          <img src="image/g5.jpg" alt="Rara Lake" />
+        </a>
+
+        <a
+          href="image/g6.jpg"
+          target="_blank"
+          title="At Kapuche Lake, the lowest glacial lake in Nepal"
+        >
+          <img src="image/g6.jpg" alt="Kapuche Lake" />
+        </a>
+
+        <a
+          href="image/g7.png"
+          target="_blank"
+          title="Cairns at Gosaikunda Lake"
+        >
+          <img src="image/g7.png" alt="Gosaikunda Lake" />
+        </a>
+
+        <a
+          href="image/g8.jpg"
+          target="_blank"
+          title="Tsho Rolpa lake in Rolwaling Valley"
+        >
+          <img src="image/g8.jpg" alt="Tsho Rolpa Lake" />
+        </a>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="title">The Lakes Of Nepal</p>
+      <p>Address: Kathmandu, Nepal</p>
+      <p>Phone: +977 9800000000</p>
+      <p>Email: <a href="mailto:lakesofnp@gmail.com">lakesofnp@gmail.com</a></p>
+      <p class="copyright">@2026 | All Rights Reserved</p>
+    </div>
+
+    <script>
+      window.onscroll = function () {
+        let button = document.getElementById("top_of_page");
+
+        if (document.documentElement.scrollTop > 700) {
+          button.style.display = "flex";
+        } else {
+          button.style.display = "none";
+        }
+      };
+
+      const image = [
+        "image/phewaslider.jpg",
+        "image/tilichoslider.jpg",
+        "image/phoksundoslider.jpg",
+        "image/raraslider.jpg",
+      ];
+      let current = 0;
+      const slider = document.getElementById("slider");
+
+      function imageSlider() {
+        slider.style.backgroundImage =
+          "linear-gradient(rgba(27,58,75,0.55), rgba(27,58,75,0.72)), url('" +
+          image[current] +
+          "')";
+      }
+
+      imageSlider();
+
+      document.getElementById("after").onclick = function () {
+        current++;
+        if (current >= image.length) {
+          current = 0;
+        }
+        imageSlider();
+      };
+    </script>
+  </body>
+</html>
