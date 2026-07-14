@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Lakes of Nepal | Homepage</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body id="top">
+    <div class="header">
+      <div class="logo">The Lakes of Nepal</div>
+
+      <nav class="nav_bar">
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="lakes.html">Famous Lakes</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="travel.html">Visitor Info</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="slider" id="slider">
+      <button id="before">&#10094;</button>
+      <div class="slider_text">
+        <h2>The Lakes of Nepal</h2>
+        <p>'Celebrating the timeless beauty of lakes'</p>
+      </div>
+      <button id="after">&#10095;</button>
+    </div>
+
+    <div class="matter">
+      <div class="intro">
+        <h2>Nepal's Lake Heritage</h2>
+        <p>
+          Few places in the world can boast of being as richly blessed with
+          natural beauty as Nepal. Among the many gifts of nature, the lakes lie
+          scattered like shimmering jewels across the lands of the country.
+          Nepal is home to more than 6,000 magnificent lakes, each with its own
+          unique charm. These lakes are far more than just bodies of water. They
+          are invaluable heritages that identify Nepal. They are one of the
+          primary reasons why people from around the world know of Nepal.
+          <br />
+          <br />
+          From the clear glacial lakes nestled among the enormous Himalayas, to
+          the lakes complementing the lush green hills with their tranquil blue,
+          and the lakes laying hidden within the plains of the Terai, every
+          region of Nepal is honored by the presence of lakes. Each one holds a
+          different character, shaped by the land and the people surrounding it.
+          <br />
+          <br />
+          These lakes quietly serve everyone who encounters them. They provide
+          fresh water and livelihoods to the local communities that depend upon
+          them for their sustenance. They welcome travelers from distant lands
+          with scenery that refuses to leave their minds even after they leave
+          the lakes, and a sense of peace they longed for. They nurture the
+          wildlife that resides by them. They serve the nation, building a
+          remarkable identity and contributing heavily to tourism, one of
+          Nepal's highest revenue making industries. The lakes are living
+          timeless treasures and a source of eternal pride.
+        </p>
+        <br />
+
+        <h2>Types of Lakes in Nepal</h2>
+        <p>
+          The collection of lakes in Nepal is fascinatingly diverse. They have
+          formed over the years through processes as unique as tectonic
+          movements to human engineering.
+        </p>
+        <dl>
+          <dt>Glacial Lakes:</dt>
+          <dd>
+            These lakes are formed by melting glaciers in the Himalayan region.
+            They are found at high altitudes. Glacial lakes are best known for
+            their crystal-clear blue waters and the scenic backdrop of snow
+            covered mountains. Tilicho Lake, Birendra Lake and Gokyo Lakes are
+            some of the most popular glacial lakes of Nepal.
+          </dd>
+
+          <dt>Tectonic Lakes:</dt>
+          <dd>
+            Tectonic lakes are created when movements of the Earth's tectonic
+            plates cause natural depressions that eventually get filled with
+            water. These lakes have existed for thousands of years and are known
+            for their depths. Rara Lake is a suited example for it.
+          </dd>
+
+          <dt>Oxbow Lakes:</dt>
+          <dd>
+            Sometimes when a river changes its course, it leaves behind a curved
+            section of water, creating a U-shaped lake. These lakes are commonly
+            found in the Terai region of Nepal.
+          </dd>
+
+          <dt>Artificial Lakes:</dt>
+          <dd>
+            Kulekhani reservoir is an iconic example of such a lake. It was
+            created by constructing reservoirs for commerical purposes rather
+            than scenic beauty. It supports irrigation, hydropower generation
+            and water supply.
+          </dd>
+        </dl>
+      </div>
+
+      <div class="sidebar">
+        <div class="side">
+          <h2>Lake of the Month</h2>
+          <img src="image/birendralakeside.webp" alt="Birendra Lake" />
+          <p>
+            Formed by the melting glaciers of the Manaslu range, Birendra Lake
+            is one of Nepal's most breathtaking glacial lakes. Located in Gorkha
+            District at an elevation of approximately 3,691 meters above sea
+            level, the lake is famous for its turquoise water and the Himalayan
+            setting. Named after the late King Birendra of Nepal, it is a
+            popular stop for trekkers on the Manaslu Circuit Trek. The lake's
+            tranquil water perfectly mirrors the mountains that stand behind it.
+          </p>
+        </div>
+
+        <div class="side">
+          <h2>A Refuge for Endangered Species</h2>
+          <img src="image/muggerside.jpg" alt="Mugger Crocodile" />
+          <p>
+            Many of Nepal's lakes provide vital habitats for endangered and
+            vulnerable wildlife. Ghodaghodi Lake, for example, is home to the
+            mugger crocodiles, while the waters of Rara Lake support Rara snow
+            trouts. Smooth-coated otters are spotted around Phewa Lake, proving
+            the importance of these lakes for Nepal's rich biodiversity.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="title">The Lakes Of Nepal</p>
+      <p>Address: Kathmandu, Nepal</p>
+      <p>Phone: +977 9800000000</p>
+      <p>Email: <a href="mailto:lakesofnp@gmail.com">lakesofnp@gmail.com</a></p>
+      <p class="copyright">@2026 | All Rights Reserved</p>
+    </div>
+
+    <a href="#top" id="top_of_page">Top of the Page</a>
+
+    <script>
+      window.onscroll = function () {
+        let button = document.getElementById("top_of_page");
+
+        if (document.documentElement.scrollTop > 700) {
+          button.style.display = "flex";
+        } else {
+          button.style.display = "none";
+        }
+      };
+
+      const image = [
+        "image/phoksundoslider.jpg",
+        "image/raraslider.jpg",
+        "image/phewaslider.jpg",
+        "image/tilichoslider.jpg",
+      ];
+      let current = 0;
+      const slider = document.getElementById("slider");
+
+      function imageSlider() {
+        slider.style.backgroundImage =
+          "linear-gradient(rgba(27,58,75,0.55), rgba(27,58,75,0.72)), url('" +
+          image[current] +
+          "')";
+      }
+
+      imageSlider();
+
+      document.getElementById("after").onclick = function () {
+        current++;
+        if (current >= image.length) {
+          current = 0;
+        }
+        imageSlider();
+      };
+    </script>
+  </body>
+</html>
